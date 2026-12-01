@@ -5,7 +5,7 @@ export const memos = [
     description:
       "Leader in NoC IP for semiconductor SoCs; strong RPO growth, positive free cash flow, and secular chip demand tailwinds.",
     source:
-      "https://docs.google.com/document/d/1fsi44k1MgTJHrmI0agOJPL6FrS97SwtP0qu8k-o4niw/edit?usp=sharing",
+      "https://drive.google.com/file/d/1arKx5452_Nw8PoBX5BguE2RBl_0CaUF_/view?usp=sharing",
     date: "Apr 28, 2025",
   },
 //   {
